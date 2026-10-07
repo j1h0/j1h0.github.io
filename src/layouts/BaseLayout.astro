@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
 
 interface Props {
   lang: 'ko' | 'en';
@@ -27,6 +28,43 @@ const { lang, title, description, path } = Astro.props as Props;
         ? stored
         : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-theme', theme);
+      // 화면 전환(ClientRouter)은 <html> 속성을 새 페이지 것으로 바꾸므로 테마를 다시 붙인다.
+      if (!window.__themeSwap) {
+        window.__themeSwap = true;
+        document.addEventListener('astro:after-swap', function () {
+          var t = null;
+          try { t = localStorage.getItem('theme'); } catch (e) {}
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+        });
+      }
+    })();
+  </script>
+  <ClientRouter />
+  <script is:inline>
+    // 국문↔영문 전환 때 읽던 위치(비율)를 유지한다. 화면 전환으로 다시 실행돼도 한 번만 건다.
+    (function () {
+      if (window.__langKeep) return;
+      window.__langKeep = true;
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest && e.target.closest('a[data-lang-switch]');
+        if (!a) return;
+        try {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          sessionStorage.setItem('langScroll', String(max > 0 ? window.scrollY / max : 0));
+        } catch (_) {}
+      }, true);
+      document.addEventListener('astro:page-load', function () {
+        var r = null;
+        try { r = sessionStorage.getItem('langScroll'); sessionStorage.removeItem('langScroll'); } catch (_) {}
+        if (r === null) return;
+        requestAnimationFrame(function () {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          window.scrollTo(0, Math.round(parseFloat(r) * max));
+        });
+      });
     })();
   </script>
 </head>
@@ -34,14 +72,17 @@ const { lang, title, description, path } = Astro.props as Props;
   <a class="skip-link" href="#main">{lang === 'ko' ? '본문으로 건너뛰기' : 'Skip to content'}</a>
   <slot />
   <script is:inline>
+    // 화면 전환 뒤에도 버튼이 동작하도록 문서 전체에 한 번만 건다.
     (function () {
-      var btn = document.getElementById('theme-toggle');
-      if (!btn) return;
-      btn.addEventListener('click', function () {
+      if (window.__themeBtn) return;
+      window.__themeBtn = true;
+      document.addEventListener('click', function (e) {
+        var btn = e.target && e.target.closest && e.target.closest('#theme-toggle');
+        if (!btn) return;
         var root = document.documentElement;
         var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         root.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
+        try { localStorage.setItem('theme', next); } catch (e2) {}
       });
     })();
   </script>

@@ -146,7 +146,7 @@ en:
   cvPdf: "/JihoShin_CV_2026_en.pdf"
   btnMail: "Email me"
   btnLab: "DFS Lab"
-  langBtn: 한국어
+  langBtn: KO
   nav:
     - {href: "#research", label: Research}
     - {href: "#career", label: Experience}
