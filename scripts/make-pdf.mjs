@@ -9,9 +9,13 @@ import puppeteer from 'puppeteer-core';
 
 const ROOT = path.resolve(process.cwd(), 'dist');
 const OUT_DIR = process.env.PDF_OUT_DIR || ROOT;
+// 바닥글 날짜는 cv.yml의 updated 값을 따른다(11-18 : 고정값이라 내용을 고쳐도 9-28로 남던 것을 고침).
+const UPDATED = (fs.readFileSync(path.resolve(process.cwd(), 'src/data/cv.yml'), 'utf-8')
+  .match(/^updated:\s*"(\d{4})-(\d{2})-(\d{2})"/m) || []).slice(1).join('.');
+if (!UPDATED) throw new Error('[make-pdf] cv.yml updated 값을 읽지 못함');
 const TARGETS = [
-  { route: '/cv/', file: 'JihoShin_CV_2026.pdf', footerLeft: '신지호 이력서 · j1h0.github.io', footerRight: '2026.09.28 기준' },
-  { route: '/en/cv/', file: 'JihoShin_CV_2026_en.pdf', footerLeft: 'Jiho Shin CV · j1h0.github.io', footerRight: 'Updated 2026.09.28' },
+  { route: '/cv/', file: 'JihoShin_CV_2026.pdf', footerLeft: '신지호 이력서 · j1h0.github.io', footerRight: `${UPDATED} 기준` },
+  { route: '/en/cv/', file: 'JihoShin_CV_2026_en.pdf', footerLeft: 'Jiho Shin CV · j1h0.github.io', footerRight: `Updated ${UPDATED}` },
 ];
 const PORT = 4173;
 const EXEC_PATH = process.env.PUPPETEER_EXECUTABLE_PATH || findLocalChrome();

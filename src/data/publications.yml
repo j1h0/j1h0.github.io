@@ -1,12 +1,12 @@
 # DFS Lab 논문 목록
-# 출처: https://sites.google.com/view/dfslab/publication (2026-09-26 curl 수집)
-# 원문 그대로 이관, 요약/축약 없음. type: journal|conference|misc
+# type: journal|conference|misc
 - id: pub-001
   type: journal
   authors: "Jiho Shin, Byoung Hun Moon"
   title: "Forensic Recoverability of Deleted Records Under Database Shrink in Microsoft SQL Server 2025: A Version-Comparative Experimental Study"
   venue: "Applied Sciences"
   year: 2026
+  date: "2026-07"
   url: "https://www.mdpi.com/2076-3417/16/13/6416"
   volume: "16"
   issue: "13"
@@ -17,6 +17,7 @@
   title: "A Vulnerability Taxonomy for Tor-Based Hidden Services: Toward a De-Anonymization Framework for Cybercrime Investigation"
   venue: "Electronics"
   year: 2026
+  date: "2026-06"
   url: "https://www.mdpi.com/2079-9292/15/11/2370"
   volume: "15"
   issue: "11"
@@ -46,6 +47,7 @@
   title: "영상 합성 기술의 문제점 및 치안과학기술 분야 대응방안"
   venue: "치안정책연구"
   year: 2024
+  date: "2024-12"
   url: "https://doi.org/10.35147/knpsi.2024.38.4.417"
   volume: "38"
   issue: "4"
@@ -108,6 +110,7 @@
   title: "Verification of Privacy Protection Reliability Through Mobile Forensic Approach Regarding iOS-based Instant Messenger"
   venue: "Sustainability"
   year: 2022
+  date: "2022-10"
   url: "https://doi.org/10.3390/su142013281"
   volume: "14"
   issue: "20"
@@ -118,6 +121,7 @@
   title: "Detection and Blocking Method against DLL Injection Attack Using PEB-LDR of ICS EWS in Smart IoT Environments"
   venue: "Journal of Internet Technology"
   year: 2022
+  date: "2022-07"
   url: "https://doi.org/10.53106/160792642022072304022"
   volume: "23"
   issue: "4"
@@ -128,6 +132,7 @@
   title: "Artifacts Analysis and Utilization of Decentralized Web Service ZeroNet for Digital Forensics"
   venue: "Security and Communication Networks"
   year: 2022
+  date: "2022-06"
   url: "https://doi.org/10.1155/2022/9418051"
   volume: "2022"
   pages: "1-10"
@@ -137,6 +142,7 @@
   title: "Analyzing and Evaluating Critical Cyber Security Challenges Faced by Vendor Organizations in Software Development: SLR Based Approach"
   venue: "IEEE Access"
   year: 2022
+  date: "2022-06"
   url: "https://doi.org/10.1109/access.2022.3179822"
   volume: "10"
   pages: "65044-65054"
@@ -146,6 +152,7 @@
   title: "Improving Method of Anomaly Detection Performance for Industrial IoT Environment"
   venue: "Computers, Materials & Continua"
   year: 2022
+  date: "2022-04"
   url: "https://doi.org/10.32604/cmc.2022.026619"
   volume: "72"
   issue: "3"
@@ -156,6 +163,7 @@
   title: "A Study on Command Block Collection and Restoration Techniques through Detection of Project File Manipulation on Engineering Workstation of Industrial Control System"
   venue: "Forensic Science International: Digital Investigation"
   year: 2022
+  date: "2022-03"
   url: "https://doi.org/10.1016/j.fsidi.2022.301354"
   volume: "40"
   pages: "301354"
@@ -165,6 +173,7 @@
   title: "몰래카메라를 악용한 2차 범죄 대응을 위한 디지털포렌식 조사 방법론"
   venue: "디지털포렌식연구"
   year: 2022
+  date: "2022-09"
   url: "https://doi.org/10.22798/KDFS.2022.16.3.102"
   volume: "16"
   issue: "3"
@@ -178,6 +187,7 @@
   title: "PC 웹 브라우저 기반 탈중앙화 가상자산 지갑 카이카스의 니모닉 노출 위험"
   venue: "치안정책연구"
   year: 2022
+  date: "2022-09"
   url: "https://doi.org/10.35147/knpsi.2022.36.3.349"
   volume: "36"
   issue: "3"
@@ -191,6 +201,7 @@
   title: "Investment Priority Analysis of ICS Information Security Resources in Smart Mobile IoT Network Environment Using the Analytic Hierarchy Process"
   venue: "Mobile Information Systems"
   year: 2020
+  date: "2020-11"
   url: "https://doi.org/10.1155/2020/8878088"
   volume: "2020"
   pages: "1-11"
@@ -200,6 +211,7 @@
   title: "Identifying and Verifying Vulnerabilities through PLC Network Protocol and Memory Structure Analysis"
   venue: "Computers, Materials & Continua"
   year: 2020
+  date: "2020-07"
   url: "https://doi.org/10.32604/cmc.2020.011251"
   volume: "65"
   issue: "1"
@@ -210,6 +222,7 @@
   title: "아시아 개발도상국 대상 사이버범죄대응 교육 모형 개발과 적용"
   venue: "치안정책연구"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.35147/knpsi.2020.34.4.313"
   volume: "34"
   issue: "4"
@@ -223,6 +236,7 @@
   title: "전기안전관리 플랫폼 보안 위협분석 및 대응방안 연구"
   venue: "전기학회논문지"
   year: 2020
+  date: "2020-07"
   url: "https://doi.org/10.5370/KIEE.2020.69.7.1135"
   volume: "69"
   issue: "7"
@@ -236,6 +250,7 @@
   title: "SCADA 디지털포렌식 동향과 향후 연구 제안"
   venue: "정보보호학회논문지"
   year: 2019
+  date: "2019-12"
   url: "https://doi.org/10.13089/JKIISC.2019.29.6.1351"
   volume: "29"
   issue: "6"
@@ -249,6 +264,7 @@
   title: "A Study on Development of IoT Software Vulnerability (Using Fake Information) Response System Based on Artificial Intelligence"
   venue: "International Journal of Engineering & Technology"
   year: 2018
+  date: "2018-08"
   url: "https://doi.org/10.14419/ijet.v7i3.33.18598"
   volume: "7"
   issue: "3.33"
@@ -259,6 +275,7 @@
   title: "Microsoft SQL Server의 원본 수집 방식에 따른 삭제 데이터의 복구 가능성 비교"
   venue: "정보보호학회논문지"
   year: 2018
+  date: "2018-08"
   url: "https://doi.org/10.13089/JKIISC.2018.28.4.859"
   volume: "28"
   issue: "4"
@@ -305,12 +322,33 @@
   authors_en: "Jiho Shin"
   title_en: "A Study on the Initial Action for the non-Proliferation of Damage Caused by Smishing"
   venue_en: "Journal of Digital Forensics"
+- id: pub-057
+  type: conference
+  authors: "신예준, 신지호"
+  title: "개발 환경 대상 공급망 공격의 포렌식 아티팩트 및 타임라인 분석 : GlassWorm을 중심으로"
+  venue: "한국디지털포렌식학회 동계학술대회"
+  year: 2026
+  date: "2026-11"
+  authors_en: "Yejun Shin, Jiho Shin"
+  title_en: "Forensic Artifact Analysis and Timeline Reconstruction of Supply Chain Attacks Targeting Developer Environments: A Case Study of GlassWorm"
+  venue_en: "Korean Digital Forensics Society Winter Conference 2026"
+- id: pub-058
+  type: conference
+  authors: "문준수, 신지호"
+  title: "리눅스 다중 산출물 교차 검증을 통한 타임스탬프 변조 탐지와 복구"
+  venue: "한국디지털포렌식학회 동계학술대회"
+  year: 2026
+  date: "2026-11"
+  authors_en: "Junsu Moon, Jiho Shin"
+  title_en: "Timestamp Tampering Detection and Recovery through Cross-Validation of Multiple Linux Artifacts"
+  venue_en: "Korean Digital Forensics Society Winter Conference 2026"
 - id: pub-029
   type: conference
   authors: "박현빈, 신지호"
   title: "크롬 원격 데스크톱(CRD) 대상 메모리 포렌식 연구: 피제어 PC에 대한 휘발성 아티팩트 분석"
   venue: "한국디지털콘텐츠학회 하계학술대회"
   year: 2026
+  date: "2026-07"
   award: "은상"
   award_en: "Silver Prize"
   url: "https://dcs.or.kr/conference/summer2026/notice/article/1086"
@@ -323,26 +361,29 @@
   title: "생성형 AI 데스크톱 애플리케이션의 로컬 데이터 저장 구조 분석 및 대화 내역 복원 기법 연구"
   venue: "한국디지털포렌식학회 하계학술대회"
   year: 2026
+  date: "2026-06"
   authors_en: "Yejun Shin, Jiho Shin"
   title_en: "A Study on Local Data Storage Structure Analysis and Conversation History Reconstruction in Generative AI Applications"
-  venue_en: "Korea Digital Forensics Society Summer Conference 2026"
+  venue_en: "Korean Digital Forensics Society Summer Conference 2026"
 - id: pub-031
   type: conference
   authors: "박현빈, 신지호"
   title: "안티포렌식 관점에서의 WebRTC 기반 크롬 원격 데스크톱(CRD) 환경 분석: 제어 PC를 통한 피제어 PC 흔적 역추적 연구"
   venue: "한국디지털포렌식학회 하계학술대회"
   year: 2026
-  award: "한국디지털포렌식학회장상"
-  award_en: "President's Award, Korean Digital Forensics Society"
+  date: "2026-06"
+  award: "학회장상"
+  award_en: "President's Award"
   authors_en: "Hyeonbin Park, Jiho Shin"
   title_en: "A Forensic Approach to Tracing Target PC Artifacts via the Host PC in Chrome Remote Desktop under Anti-Forensics Scenarios"
-  venue_en: "Korea Digital Forensics Society Summer Conference 2026"
+  venue_en: "Korean Digital Forensics Society Summer Conference 2026"
 - id: pub-032
   type: conference
   authors: "Donghyun Kim, Seungho Jeon, Jiho Shin, Jung Taek Seo"
   title: "OCR meets the Dark Web: Identifying the Content Type Regarding Illegal and Cybercrime"
   venue: "World Conference on Information Security Applications (WISA)"
   year: 2024
+  date: "2024-01"
   url: "https://doi.org/10.1007/978-981-99-8024-6_16"
 - id: pub-033
   type: conference
@@ -350,24 +391,28 @@
   title: "Deriving IoT Botnet Defense Technique Using MITRE ATT&CK-D3FEND"
   venue: "International Conference on Mobile Internet Security (Mobisec)"
   year: 2022
+  date: "2022-12"
 - id: pub-034
   type: conference
   authors: "Hohun Jin, Jiho Shin, Jung Taek Seo"
   title: "A Study on Botnet Attack Formulation Technique for 5G Massive IoT Targets"
   venue: "International Conference on Mobile Internet Security (Mobisec)"
   year: 2022
+  date: "2022-12"
 - id: pub-035
   type: conference
   authors: "Changhyung Roh, Ilhwan Ji, Jiho Shin, Jung Taek Seo"
   title: "A Study on PLC Data Integrity Verification Using Private Blockchain"
   venue: "International Conference on Mobile Internet Security (Mobisec)"
   year: 2022
+  date: "2022-12"
 - id: pub-036
   type: conference
   authors: "최재혁, 신지호, 윤철희, 서정택"
   title: "자율주행자동차 OTA 환경에서의 보안 위협 분석 및 대응방안"
   venue: "한국융합보안학회 하계학술대회"
   year: 2022
+  date: "2022-07"
   award: "우수논문상"
   award_en: "Excellent Paper Award"
   authors_en: "Jaehyeok Choi, Jiho Shin, Choel Hee Yoon, Jung Taek Seo"
@@ -455,6 +500,7 @@
   title: "Research on PEB-LDR Data Analysis Technique for DLL Injection Detection on ICS Engineering Workstation"
   venue: "International Conference on Intelligent Computing and its Emerging Applications (ICEA)"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.1145/3440943.3444734"
 - id: pub-048
   type: conference
@@ -462,6 +508,7 @@
   title: "A Study on the Digital Forensic Method for Decentralized Web Service"
   venue: "International Conference on Intelligent Computing and its Emerging Applications (ICEA)"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.1145/3440943.3444736"
 - id: pub-049
   type: conference
@@ -469,6 +516,7 @@
   title: "A Study on the Application of Technical Assessment Methodology(TAM) for Cyber Security in Nuclear Power Plant"
   venue: "International Conference on Intelligent Computing and its Emerging Applications (ICEA)"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.1145/3440943.3444741"
 - id: pub-050
   type: conference
@@ -476,6 +524,7 @@
   title: "Detection and Analysis Technique for Manipulation Attacks on PLC Control Logic"
   venue: "International Conference on Intelligent Computing and its Emerging Applications (ICEA)"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.1145/3440943.3444742"
 - id: pub-051
   type: conference
@@ -483,6 +532,7 @@
   title: "Study on Anomaly Detection Technique in an Industrial Control System Based on Machine Learning"
   venue: "International Conference on Intelligent Computing and its Emerging Applications (ICEA)"
   year: 2020
+  date: "2020-12"
   url: "https://doi.org/10.1145/3440943.3444743"
 - id: pub-052
   type: conference
@@ -490,6 +540,7 @@
   title: "Memory Modulation Attack through PLC Vulnerability"
   venue: "International Conference on Internet (ICONI)"
   year: 2019
+  date: "2019-12"
   award: "Outstanding Paper Award"
 - id: pub-053
   type: misc
@@ -497,6 +548,7 @@
   title: "클라우드 환경에서 디지털포렌식 수사의 한계와 대응 : PaaS 기반 Database를 중심으로"
   venue: "치안과학기술리뷰"
   year: 2026
+  date: "2026-05"
   url: "https://psi.police.ac.kr/police/board/view.do?bbsId=BBSMSTR_000000000157&pageIndex=1&nttId=159204&menuNo=115007000000"
   authors_en: "Jiho Shin"
   title_en: "Limitations of and Responses to Digital Forensic Investigation in Cloud Environments: Focusing on PaaS-Based Databases"
@@ -507,6 +559,7 @@
   title: "발전시설 사이버보안 평가 방법론 TAM(Technical Assessment Methodology) 분석"
   venue: "정보보호학회지"
   year: 2020
+  date: "2020-10"
   url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10484340"
   authors_en: "Daun Jung, Jiho Shin, Chaechang Lee, Kookheui Kwon, Jung Taek Seo"
   title_en: "An Analysis of the Technical Assessment Methodology (TAM) for Cybersecurity Assessment of Power Generation Facilities"
@@ -517,6 +570,7 @@
   title: "지능형 치안 서비스 기술 동향"
   venue: "전자통신동향분석"
   year: 2019
+  date: "2019-02"
   url: "https://doi.org/10.22648/ETRI.2019.J.340110"
   authors_en: "J.S. Bang, W.J. Park, S.Y. Yoon, Jiho Shin, Y.T. Lee"
   title_en: "Trends of Intelligent Public Safety Service Technologies"
@@ -527,6 +581,7 @@
   title: "치안정보 데이터뱅크 구축을 위한 민감정보 비식별화 방안 연구"
   venue: "정보및제어논문집"
   year: 2018
+  date: "2018-10"
   url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07562620"
   authors_en: "Sangyun Lee, Gyeongrok Yeom, Jiho Shin, Junseong Bang, Seunghui Kim, Yeongsu Park, Wonju Park, Yongtae Lee"
   title_en: "A Study on Non-identification of Sensitive Information for Construction of Police Information Databank"
