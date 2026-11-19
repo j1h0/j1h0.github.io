@@ -4,7 +4,11 @@ import Icon from './Icon.astro';
 interface Props { t: any; lang: 'ko' | 'en'; ongoingProjects: any[]; closedProjects: any[]; intlMeta: string }
 const { t, lang, ongoingProjects, closedProjects, intlMeta } = Astro.props as Props;
 const closedLabel = `${t.closedMoreLabel} (${closedProjects.length}${lang === 'ko' ? '건' : ''})`;
-const intlLabel = `${t.intlMoreLabel}`;
+// 국제개발협력은 최근 몇 건을 펼친 채로 보이고 나머지만 접는다(11-19 교수님 : 칸 여유만큼 최근 내용을 보이게).
+const INTL_SHOWN = 2;
+const intlRecent = t.intl.slice(0, INTL_SHOWN);
+const intlRest = t.intl.slice(INTL_SHOWN);
+const intlLabel = lang === 'ko' ? `이전 ${intlRest.length}건 보기` : `Show ${intlRest.length} earlier`;
 ---
 <section class="band alt" id="projects">
   <div class="container projects-grid">
@@ -35,17 +39,27 @@ const intlLabel = `${t.intlMoreLabel}`;
         {t.intlCountries.map((c: string) => <span class="chip chip-tertiary">{c}</span>)}
       </div>
       <p class="intl-roles">{t.intlRoles}</p>
-      <details>
-        <summary class="more-toggle"><Icon name="chevron" />{intlLabel}</summary>
-        <div>
-          {t.intl.map((il: any) => (
+      <div>
+        {intlRecent.map((il: any) => (
             <div class="intl-row">
               <span class="year">{il.year}</span>
               <div><div class="title">{il.title}</div><div class="role">{il.role}</div></div>
             </div>
-          ))}
-        </div>
-      </details>
+        ))}
+      </div>
+      {intlRest.length > 0 && (
+        <details>
+          <summary class="more-toggle"><Icon name="chevron" />{intlLabel}</summary>
+          <div>
+            {intlRest.map((il: any) => (
+            <div class="intl-row">
+              <span class="year">{il.year}</span>
+              <div><div class="title">{il.title}</div><div class="role">{il.role}</div></div>
+            </div>
+            ))}
+          </div>
+        </details>
+      )}
     </div>
   </div>
 </section>

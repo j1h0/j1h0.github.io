@@ -92,7 +92,6 @@ ko:
   projRnd: "경찰청 국가R&D사업 기획·평가 4건"
   intlCountries: ["네팔", "동티모르", "스리랑카", "방글라데시", "오만", "튀니지", "몽골", "콜롬비아", "아시아 11개국"]
   intlRoles: "예비조사 총괄, 사업평가, 커리큘럼 개발·강의, 장비분야 전문가"
-  intlMoreLabel: "13건 목록 보기"
   intlPeriod: "2016~2026"
   intlFunders: "KOICA·UNDP"
   intl:
@@ -222,7 +221,6 @@ en:
   projRnd: "Four KNPA national R&D planning and evaluation projects"
   intlCountries: ["Nepal", "Timor-Leste", "Sri Lanka", "Bangladesh", "Oman", "Tunisia", "Mongolia", "Colombia", "11 Asian countries"]
   intlRoles: "Lead of feasibility studies, project evaluation, curriculum development and teaching, equipment expert"
-  intlMoreLabel: "See all"
   intlPeriod: "2016~2026"
   intlFunders: "KOICA, UNDP"
   intl:
