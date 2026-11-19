@@ -11,7 +11,7 @@ ko:
   nameAlt: "Jiho Shin, Ph.D."
   role: 조교수
   affil: 목원대학교 AI·SW융합대학 컴퓨터융합학부
-  intro: "IT 개발자로 5년, 경찰 사이버수사관과 포렌식 분석관으로 7년, 치안 연구기관에서 11년. 현장에서 막혔던 문제를 연구합니다."
+  intro: "개발자로 시작해 사이버수사관과 치안 연구자를 거쳐, 지금은 대학에서 디지털포렌식을 연구하고 가르칩니다. 수사 현장에서 실제로 쓰이는 기술을 목표로 합니다."
   keywords: ["Digital Forensics", "Cybersecurity", "Cybercrime Investigation"]
   btnCv: "이력서 내려받기 (PDF)"
   cvPdf: "/JihoShin_CV_2026.pdf"
@@ -141,7 +141,7 @@ en:
   nameAlt: "신지호, Ph.D."
   role: "Assistant Professor"
   affil: "Division of Computer Science Convergence, College of AI·SW Convergence, Mokwon University"
-  intro: "Five years as an IT developer, seven as a police cybercrime investigator and forensic examiner, eleven at police research institutes. I research the problems I hit in the field."
+  intro: "I started as a software developer, became a police cybercrime investigator and then a police researcher, and now research and teach digital forensics at a university. I aim for techniques that investigators actually use."
   keywords: ["Digital Forensics", "Cybersecurity", "Cybercrime Investigation"]
   btnCv: "Download CV (PDF)"
   cvPdf: "/JihoShin_CV_2026_en.pdf"
