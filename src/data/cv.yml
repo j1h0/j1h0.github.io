@@ -127,7 +127,7 @@ ko:
   projectsEn:
     proj-001: {title: "Practical digital forensics training content for countering crimes by senior officials and AI misuse", agency: "Corruption Investigation Office for High-ranking Officials", role: "Co-investigator"}
     proj-002: {title: "Policy study on expanding the role of KNPA digital forensic examiners", agency: "Korean National Police Agency", role: "Co-investigator"}
-    proj-003: {title: "Assessment of the national digital forensics infrastructure and mid- to long-term policy directions", agency: "KIISC Digital Forensics Research Group", role: "Researcher"}
+    proj-003: {title: "Assessment of the national digital forensics infrastructure and mid- to long-term policy directions", agency: "KIISC Digital Forensics Research Group", role: "Co-investigator"}
     proj-004: {title: "Self-evolving deepfake detection to prevent social harms of generative AI", agency: "Ministry of Science and ICT", role: "Researcher"}
     proj-005: {title: "Data drift management to overcome performance degradation of analysis models", agency: "Ministry of Science and ICT", role: "Researcher"}
     proj-006: {title: "Future strategy for smart railway policing", agency: "Ministry of Land, Infrastructure and Transport", role: "Co-investigator"}
