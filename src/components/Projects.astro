@@ -26,15 +26,15 @@ const intlLabel = lang === 'ko' ? `이전 ${intlRest.length}건 보기` : `Show 
         </div>
       ))}
       {projRecent.map((p: any) => (
-        <div class="proj-past-row"><div class="title">{p.title}</div><div class="meta">{p.period} · {p.agency} · {p.role}</div></div>
+        <div class="intl-row"><span class="year">{p.period}</span><div><div class="title">{p.title}</div><div class="role">{p.agency} · <span style="white-space:nowrap">{p.role}</span></div></div></div>
       ))}
       <details>
         <summary class="more-toggle"><Icon name="chevron" />{projLabel}</summary>
-        <div style="display:flex;flex-direction:column;gap:8px;padding:8px 4px 0;">
+        <div>
           {projRest.map((p: any) => (
-            <div class="proj-past-row"><div class="title">{p.title}</div><div class="meta">{p.period} · {p.agency} · {p.role}</div></div>
+            <div class="intl-row"><span class="year">{p.period}</span><div><div class="title">{p.title}</div><div class="role">{p.agency} · <span style="white-space:nowrap">{p.role}</span></div></div></div>
           ))}
-          <p class="proj-rnd-note">{t.projRnd}</p>
+          <p class="proj-rnd-note" style="margin-top:12px;">{t.projRnd}</p>
         </div>
       </details>
     </div>
